@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymPro | Ultimate Fitness Management</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <span>GymPro</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-view="dashboard">
+                    <i class="fas fa-chart-pie"></i>
+                    Dashboard
+                </a>
+                <a href="#" class="nav-item" data-view="members">
+                    <i class="fas fa-users"></i>
+                    Members
+                </a>
+                <a href="#" class="nav-item" data-view="trainers">
+                    <i class="fas fa-user-tie"></i>
+                    Trainers
+                </a>
+                <a href="#" class="nav-item" data-view="plans">
+                    <i class="fas fa-layer-group"></i>
+                    Plans
+                </a>
+                <a href="#" class="nav-item" data-view="revenue">
+                    <i class="fas fa-wallet"></i>
+                    Revenue
+                </a>
+                <a href="#" class="nav-item" data-view="attendance">
+                    <i class="fas fa-calendar-check"></i>
+                    Attendance
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header>
+                <div class="header-title">
+                    <h1 id="view-title">Dashboard</h1>
+                    <p id="view-subtitle">Welcome back, Administrator</p>
+                </div>
+                <div class="user-profile">
+                    <div class="user-img"></div>
+                    <span class="user-name">Admin User</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </header>
+
+            <div id="content-area">
+                <!-- Dashboard Content (Default) -->
+                <div class="dashboard-view fade-in">
+                    <div class="hero-banner">
+                        <img src="" id="hero-img" alt="Gym Hero">
+                        <div class="hero-content">
+                            <h2>The Future of Fitness</h2>
+                            <p>Manage your elite fitness community with precision and style.</p>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <div class="stat-icon"><i class="fas fa-user-friends"></i></div>
+                                <span class="stat-change up">+12%</span>
+                            </div>
+                            <div class="stat-value">1,280</div>
+                            <div class="stat-label">Total Members</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <div class="stat-icon" style="background: rgba(16, 185, 129, 0.1); color: var(--success);"><i class="fas fa-check-circle"></i></div>
+                                <span class="stat-change up">+5.4%</span>
+                            </div>
+                            <div class="stat-value">942</div>
+                            <div class="stat-label">Active Subscriptions</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <div class="stat-icon" style="background: rgba(251, 191, 36, 0.1); color: var(--gold-color);"><i class="fas fa-dollar-sign"></i></div>
+                                <span class="stat-change up">+8.2%</span>
+                            </div>
+                            <div class="stat-value">$12.4k</div>
+                            <div class="stat-label">Monthly Revenue</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <div class="stat-icon" style="background: rgba(239, 68, 68, 0.1); color: var(--danger);"><i class="fas fa-clock"></i></div>
+                                <span class="stat-change">42</span>
+                            </div>
+                            <div class="stat-value">15</div>
+                            <div class="stat-label">Pending Renewals</div>
+                        </div>
+                    </div>
+
+                    <div class="data-section">
+                        <div class="section-header">
+                            <h2>Recent Active Memberships</h2>
+                            <button class="btn-primary">View All Members</button>
+                        </div>
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>FULL NAME</th>
+                                        <th>PLAN TYPE</th>
+                                        <th>START DATE</th>
+                                        <th>EXPIRY DATE</th>
+                                        <th>STATUS</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="active-members-body">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <div id="modal-container" class="modal-overlay"></div>
+    <script src="app.js"></script>
+</body>
+</html>
